@@ -1,0 +1,20 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.group + .group[data-spacing-before="none"] {
+  margin-block-start: 0;
+}
+
+.group[data-spacing-before="group"] {
+  margin-block-start: var(--tooltip-group-gap);
+}
+
+.group[data-spacing-before="section"] {
+  margin-block-start: var(--tooltip-section-gap);
+}

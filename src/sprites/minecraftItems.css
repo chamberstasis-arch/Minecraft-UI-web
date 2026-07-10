@@ -1,0 +1,14 @@
+@import "minecraft-items-css/src/minecraft-items-spritesheet.css";
+
+:root {
+  --mc-items-sheet: url("/minecraft-items-spritesheet.png");
+  --mc-items-unit: 32px;
+  --mc-items-width: 1024px;
+  --mc-items-height: 3648px;
+}
+
+.mc-icon,
+.icon-32 {
+  background-image: var(--mc-items-sheet) !important;
+  image-rendering: pixelated;
+}

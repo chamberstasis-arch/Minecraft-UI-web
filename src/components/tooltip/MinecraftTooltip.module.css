@@ -1,0 +1,79 @@
+.tooltip {
+  display: inline-block;
+  inline-size: max-content;
+  min-inline-size: max-content;
+  max-inline-size: none;
+  block-size: auto;
+  box-sizing: border-box;
+  overflow: var(--tooltip-overflow);
+  border: var(--tooltip-border-width) var(--tooltip-border-style) var(--tooltip-border);
+  border-radius: var(--tooltip-radius);
+  background: var(--tooltip-surface);
+  box-shadow:
+    0 0 0 var(--tooltip-outline-width) var(--tooltip-outline),
+    var(--tooltip-pixel-shadow-x) var(--tooltip-pixel-shadow-y) 0 var(--tooltip-shadow-spread)
+      var(--tooltip-shadow);
+  color: var(--tooltip-text-secondary);
+  font-family: var(--tooltip-font-family);
+  font-size: var(--tooltip-font-size);
+  font-weight: var(--tooltip-font-weight-regular);
+  line-height: var(--tooltip-line-box);
+  text-align: start;
+  text-shadow: var(--tooltip-text-shadow-offset-x) var(--tooltip-text-shadow-offset-y) 0
+    var(--tooltip-text-shadow-color);
+  image-rendering: var(--tooltip-rendering);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  padding: var(--tooltip-padding-block) var(--tooltip-padding-inline);
+}
+
+.tooltip :global(p),
+.tooltip :global(h1),
+.tooltip :global(h2),
+.tooltip :global(h3) {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+.tooltip[data-embedded="true"] {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.tooltip[data-embedded="true"] .content {
+  padding: 0;
+}
+
+.tooltip[data-overflow-strategy="viewport-safe"] {
+  inline-size: fit-content;
+  min-inline-size: 0;
+  max-inline-size: var(--tooltip-viewport-inline-size);
+}
+
+.tooltip[data-overflow-strategy="viewport-safe"] :global(p),
+.tooltip[data-overflow-strategy="viewport-safe"] :global(div) {
+  max-inline-size: 100%;
+}
+
+.tooltip[data-overflow-strategy="viewport-safe"] :global(p) {
+  inline-size: auto;
+  width: auto;
+  block-size: auto;
+  min-block-size: var(--tooltip-line-box);
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.tooltip[data-overflow-strategy="viewport-safe"] [data-preserve-whitespace] {
+  inline-size: auto;
+  width: auto;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}

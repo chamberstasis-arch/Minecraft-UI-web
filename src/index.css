@@ -1,0 +1,56 @@
+@import "./sprites/minecraftItems.css";
+@import "./core/tooltipTokens.css";
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("/fonts/MinecraftDefault-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("/fonts/MinecraftDefault-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src: url("/fonts/MinecraftDefault-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-block-size: 100%;
+  margin: 0;
+}
+
+body,
+button {
+  font-family: var(--mc-font);
+}
+
+body {
+  min-inline-size: 320px;
+  background: var(--mc-app-surface);
+  cursor: default;
+  image-rendering: pixelated;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  color: var(--mc-white);
+  background: var(--mc-dark-purple);
+}

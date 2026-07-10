@@ -1,0 +1,6 @@
+.position {
+  position: absolute;
+  inset-inline-start: calc(var(--slot-x) * var(--mc-px));
+  inset-block-start: calc(var(--slot-y) * var(--mc-px));
+  z-index: var(--mc-z-slots);
+}

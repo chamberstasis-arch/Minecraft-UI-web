@@ -1,0 +1,6 @@
+.highlight {
+  position: absolute;
+  inset: 0;
+  z-index: var(--mc-z-hover);
+  pointer-events: none;
+}

@@ -1,0 +1,79 @@
+.text {
+  display: block;
+  inline-size: max-content;
+  width: max-content;
+  min-block-size: var(--tooltip-line-box);
+  margin: 0;
+  color: var(--tooltip-text-secondary);
+  line-height: var(--tooltip-line-box);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.text[data-preserve-whitespace="true"] {
+  white-space: pre-wrap;
+}
+
+.text[data-preserve-whitespace="false"] {
+  white-space: normal;
+}
+
+.text[data-tone="primary"] {
+  color: var(--tooltip-text-primary);
+}
+
+.text[data-tone="secondary"] {
+  color: var(--tooltip-text-secondary);
+}
+
+.text[data-tone="muted"] {
+  color: var(--tooltip-text-muted);
+}
+
+.text[data-tone="positive"] {
+  color: var(--tooltip-text-positive);
+}
+
+.text[data-tone="danger"] {
+  color: var(--tooltip-text-danger);
+}
+
+.text[data-tone="resource"] {
+  color: var(--tooltip-text-resource);
+}
+
+.text[data-tone="ability"] {
+  color: var(--tooltip-text-ability);
+}
+
+.text[data-tone="highlight"] {
+  color: var(--tooltip-text-highlight);
+}
+
+.text[data-tone="rarity"][data-rarity="common"] {
+  color: var(--tooltip-text-rarity-common);
+}
+
+.text[data-tone="rarity"][data-rarity="uncommon"] {
+  color: var(--tooltip-text-rarity-uncommon);
+}
+
+.text[data-tone="rarity"][data-rarity="rare"] {
+  color: var(--tooltip-text-rarity-rare);
+}
+
+.text[data-tone="rarity"][data-rarity="epic"] {
+  color: var(--tooltip-text-rarity-epic);
+}
+
+.text[data-tone="rarity"][data-rarity="legendary"] {
+  color: var(--tooltip-text-rarity-legendary);
+}
+
+.text[data-tone="rarity"][data-rarity="mythic"] {
+  color: var(--tooltip-text-rarity-mythic);
+}
+
+.text[data-tone="rarity"][data-rarity="special"] {
+  color: var(--tooltip-text-rarity-special);
+}

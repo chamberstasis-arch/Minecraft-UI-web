@@ -1,0 +1,5 @@
+.portal {
+  position: fixed;
+  z-index: var(--mc-z-tooltip);
+  pointer-events: none;
+}

@@ -1,0 +1,137 @@
+.playground {
+  display: grid;
+  gap: var(--tooltip-section-gap);
+  align-items: start;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tooltip-group-gap);
+  max-inline-size: calc(170 * var(--mc-px));
+}
+
+.choice,
+.toggle {
+  margin: 0;
+  padding: var(--tooltip-space-2) var(--tooltip-space-3);
+  border: var(--mc-px) solid var(--mc-gui-deep);
+  border-radius: 0;
+  color: var(--mc-white);
+  background: var(--mc-gui-dark);
+  box-shadow:
+    inset var(--mc-px) var(--mc-px) 0 var(--mc-gui-light),
+    inset calc(-1 * var(--mc-px)) calc(-1 * var(--mc-px)) 0 var(--mc-gui-deep);
+  cursor: pointer;
+  font-family: var(--mc-font);
+  font-size: var(--mc-font-label);
+  line-height: var(--mc-font-label);
+  text-align: start;
+}
+
+.choice:hover,
+.choice:focus-visible,
+.choice[aria-pressed="true"],
+.toggle:hover,
+.toggle:focus-visible,
+.toggle[aria-pressed="true"] {
+  color: var(--mc-yellow);
+  background: var(--mc-slot-hover);
+}
+
+.choice:focus-visible,
+.toggle:focus-visible {
+  outline: var(--mc-px) solid var(--mc-yellow);
+  outline-offset: var(--mc-px);
+}
+
+.comparison {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  gap: var(--tooltip-section-gap);
+  align-items: start;
+}
+
+.reference,
+.rendered {
+  position: relative;
+  display: grid;
+  gap: var(--tooltip-group-gap);
+  inline-size: max-content;
+  margin: 0;
+  padding: var(--tooltip-space-3);
+  border: var(--mc-px) solid var(--mc-gui-deep);
+  background: var(--mc-panel-surface);
+  box-shadow:
+    inset var(--mc-px) var(--mc-px) 0 var(--mc-panel-highlight),
+    inset calc(-1 * var(--mc-px)) calc(-1 * var(--mc-px)) 0 var(--mc-panel-shadow);
+}
+
+.reference figcaption,
+.renderedLabel {
+  color: var(--mc-gray);
+  font-family: var(--mc-font);
+  font-size: var(--mc-font-label);
+  line-height: var(--mc-font-label);
+}
+
+.reference img {
+  display: block;
+  max-inline-size: calc(130 * var(--mc-px));
+  image-rendering: pixelated;
+}
+
+.referenceUnavailable {
+  inline-size: calc(64 * var(--mc-px));
+  color: var(--mc-gray);
+  font-size: var(--mc-font-label);
+  line-height: var(--mc-font-label);
+}
+
+.rendered[data-baseline="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 15px,
+    var(--mc-debug-grid) 15px,
+    var(--mc-debug-grid) 16px
+  );
+  pointer-events: none;
+}
+
+.rendered > :not(.renderedLabel) {
+  position: relative;
+  z-index: 2;
+}
+
+.debug {
+  display: grid;
+  gap: var(--tooltip-line-gap);
+  margin: 0;
+  padding: var(--tooltip-space-3);
+  border: var(--mc-px) solid var(--mc-gui-deep);
+  color: var(--mc-gray);
+  background: var(--mc-panel-surface);
+  font-family: var(--mc-font);
+  font-size: var(--mc-font-label);
+  line-height: var(--mc-font-label);
+}
+
+.debugRow {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  gap: var(--tooltip-space-3);
+}
+
+.debugRow dt,
+.debugRow dd {
+  margin: 0;
+}
+
+.debugRow dt {
+  color: var(--mc-aqua);
+}

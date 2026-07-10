@@ -1,0 +1,94 @@
+.line {
+  display: block;
+  box-sizing: border-box;
+  inline-size: max-content;
+  width: max-content;
+  block-size: var(--tooltip-line-box);
+  min-block-size: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  font-size: var(--tooltip-font-size);
+  color: var(--tooltip-text-secondary);
+  line-height: var(--tooltip-line-box);
+  letter-spacing: 0;
+  text-align: start;
+  text-shadow: var(--tooltip-text-shadow-offset-x) var(--tooltip-text-shadow-offset-y) 0
+    var(--tooltip-text-shadow-color);
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.line > .segment {
+  position: relative;
+  inset-block-start: var(--tooltip-baseline-offset);
+}
+
+.line[data-indent="level-1"] {
+  margin-inline-start: var(--tooltip-indent-level-1);
+}
+
+.segment[data-emphasis="strong"] {
+  font-weight: var(--tooltip-font-weight-strong);
+}
+
+.segment[data-tone="primary"] {
+  color: var(--tooltip-text-primary);
+}
+
+.segment[data-tone="secondary"] {
+  color: var(--tooltip-text-secondary);
+}
+
+.segment[data-tone="muted"] {
+  color: var(--tooltip-text-muted);
+}
+
+.segment[data-tone="positive"] {
+  color: var(--tooltip-text-positive);
+}
+
+.segment[data-tone="danger"] {
+  color: var(--tooltip-text-danger);
+}
+
+.segment[data-tone="resource"] {
+  color: var(--tooltip-text-resource);
+}
+
+.segment[data-tone="ability"] {
+  color: var(--tooltip-text-ability);
+}
+
+.segment[data-tone="highlight"] {
+  color: var(--tooltip-text-highlight);
+}
+
+.line[data-rarity="common"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-common);
+}
+
+.line[data-rarity="uncommon"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-uncommon);
+}
+
+.line[data-rarity="rare"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-rare);
+}
+
+.line[data-rarity="epic"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-epic);
+}
+
+.line[data-rarity="legendary"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-legendary);
+}
+
+.line[data-rarity="mythic"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-mythic);
+}
+
+.line[data-rarity="special"] .segment[data-tone="rarity"] {
+  color: var(--tooltip-text-rarity-special);
+}

@@ -1,0 +1,12 @@
+.grid {
+  position: absolute;
+  inset-inline-start: calc(var(--grid-x) * var(--mc-px));
+  inset-block-start: calc(var(--grid-y) * var(--mc-px));
+  z-index: var(--mc-z-slots);
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), var(--mc-slot-size));
+  grid-template-rows: repeat(var(--grid-rows), var(--mc-slot-size));
+  gap: var(--mc-slot-gap);
+  inline-size: max-content;
+  block-size: max-content;
+}

@@ -1,0 +1,54 @@
+.icon {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+.icon[data-enchanted="true"]::after {
+  content: "";
+  position: absolute;
+  inset: calc(-11 * var(--mc-px));
+  z-index: 1;
+  background-image:
+    repeating-linear-gradient(
+      var(--mc-glint-angle),
+      transparent 0,
+      transparent calc(3 * var(--mc-px)),
+      color-mix(in srgb, var(--mc-glint-color) 42%, transparent) calc(4 * var(--mc-px)),
+      color-mix(in srgb, var(--mc-glint-color) 88%, var(--mc-glint-deep)) calc(5 * var(--mc-px)),
+      var(--mc-glint-light) calc(6 * var(--mc-px)),
+      transparent calc(10 * var(--mc-px))
+    ),
+    repeating-linear-gradient(
+      var(--mc-glint-angle),
+      transparent 0,
+      transparent calc(9 * var(--mc-px)),
+      var(--mc-glint-wave-a) calc(10 * var(--mc-px)),
+      var(--mc-glint-wave-b) calc(12 * var(--mc-px)),
+      transparent calc(15 * var(--mc-px))
+    );
+  background-size:
+    calc(24 * var(--mc-px)) calc(24 * var(--mc-px)),
+    calc(16 * var(--mc-px)) calc(16 * var(--mc-px));
+  mix-blend-mode: screen;
+  opacity: 0.78;
+  animation: glint var(--mc-glint-speed) linear infinite;
+}
+
+@keyframes glint {
+  from {
+    transform: translate3d(calc(-14 * var(--mc-px)), calc(10 * var(--mc-px)), 0);
+  }
+
+  to {
+    transform: translate3d(calc(14 * var(--mc-px)), calc(-10 * var(--mc-px)), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon[data-enchanted="true"]::after {
+    animation: none;
+  }
+}

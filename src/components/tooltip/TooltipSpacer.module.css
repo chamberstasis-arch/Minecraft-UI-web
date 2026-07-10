@@ -1,0 +1,11 @@
+.spacer[data-size="line"] {
+  block-size: var(--tooltip-line-height-unit);
+}
+
+.spacer[data-size="group"] {
+  block-size: var(--tooltip-group-gap);
+}
+
+.spacer[data-size="section"] {
+  block-size: var(--tooltip-section-gap);
+}

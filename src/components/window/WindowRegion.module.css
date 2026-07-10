@@ -1,0 +1,8 @@
+.region {
+  position: absolute;
+  inset-inline-start: calc(var(--region-x) * var(--mc-px));
+  inset-block-start: calc(var(--region-y) * var(--mc-px));
+  z-index: var(--mc-z-labels);
+  inline-size: calc(var(--region-width) * var(--mc-px));
+  block-size: calc(var(--region-height) * var(--mc-px));
+}

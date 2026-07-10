@@ -1,0 +1,68 @@
+:root {
+  --tooltip-scale: var(--mc-scale);
+  --tooltip-unit: var(--mc-px);
+
+  --tooltip-space-1: var(--mc-tooltip-space-1);
+  --tooltip-space-2: var(--mc-tooltip-space-2);
+  --tooltip-space-3: var(--mc-tooltip-space-3);
+  --tooltip-space-4: var(--mc-tooltip-space-4);
+  --tooltip-space-6: var(--mc-tooltip-space-6);
+  --tooltip-space-8: var(--mc-tooltip-space-8);
+
+  --tooltip-padding-inline: var(--mc-tooltip-padding-inline);
+  --tooltip-padding-block: var(--mc-tooltip-padding-block);
+  --tooltip-indent-level-1: var(--tooltip-space-4);
+  --tooltip-line-gap: var(--mc-tooltip-line-gap);
+  --tooltip-group-gap: var(--mc-tooltip-group-gap);
+  --tooltip-section-gap: var(--mc-tooltip-section-gap);
+  --tooltip-line-height-unit: var(--mc-tooltip-line-height-unit);
+  --tooltip-line-box: var(--mc-tooltip-line-box);
+  --tooltip-line-height: var(--tooltip-line-box);
+  --tooltip-baseline-offset: var(--mc-tooltip-baseline-offset);
+  --tooltip-viewport-safe-gap: var(--mc-tooltip-viewport-safe-gap);
+
+  --tooltip-radius: 0;
+  --tooltip-border-style: solid;
+  --tooltip-border-width: var(--mc-tooltip-border-width);
+  --tooltip-outline-width: var(--mc-tooltip-outline-width);
+  --tooltip-rendering: pixelated;
+  --tooltip-overflow: visible;
+  --tooltip-pixel-shadow-x: var(--tooltip-unit);
+  --tooltip-pixel-shadow-y: var(--tooltip-unit);
+  --tooltip-shadow-spread: 0;
+
+  --tooltip-font-family: var(--mc-font);
+  --tooltip-raster-size: 8px;
+  --tooltip-font-size: var(--mc-font-tooltip);
+  --tooltip-title-size: var(--tooltip-font-size);
+  --tooltip-body-size: var(--tooltip-font-size);
+  --tooltip-meta-size: var(--tooltip-font-size);
+  --tooltip-font-weight-regular: 400;
+  --tooltip-font-weight-strong: 700;
+
+  --tooltip-surface: var(--mc-tooltip-surface);
+  --tooltip-surface-overlay: var(--mc-tooltip-surface-overlay);
+  --tooltip-border: var(--mc-tooltip-border);
+  --tooltip-outline: var(--mc-tooltip-outline);
+  --tooltip-shadow: var(--mc-tooltip-shadow);
+
+  --tooltip-text-primary: var(--mc-white);
+  --tooltip-text-secondary: var(--mc-gray);
+  --tooltip-text-muted: var(--mc-dark-gray);
+  --tooltip-text-positive: var(--mc-green);
+  --tooltip-text-danger: var(--mc-red);
+  --tooltip-text-resource: var(--mc-aqua);
+  --tooltip-text-ability: var(--mc-gold);
+  --tooltip-text-highlight: var(--mc-yellow);
+  --tooltip-text-rarity-common: var(--mc-white);
+  --tooltip-text-rarity-uncommon: var(--mc-green);
+  --tooltip-text-rarity-rare: var(--mc-blue);
+  --tooltip-text-rarity-epic: var(--mc-purple);
+  --tooltip-text-rarity-legendary: var(--mc-gold);
+  --tooltip-text-rarity-mythic: var(--mc-dark-purple);
+  --tooltip-text-rarity-special: var(--mc-red);
+
+  --tooltip-text-shadow-color: var(--mc-black);
+  --tooltip-text-shadow-offset-x: var(--tooltip-space-1);
+  --tooltip-text-shadow-offset-y: var(--tooltip-space-1);
+}

@@ -1,0 +1,4 @@
+.window {
+  color: var(--mc-hypixel-window-text);
+  background: var(--mc-panel-surface);
+}

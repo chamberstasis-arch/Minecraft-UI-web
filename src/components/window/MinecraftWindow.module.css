@@ -1,0 +1,80 @@
+.window {
+  position: relative;
+  inline-size: calc(var(--window-width) * var(--mc-px));
+  block-size: calc(var(--window-height) * var(--mc-px));
+  isolation: isolate;
+  color: var(--mc-window-label);
+  background: var(--mc-gui-bg);
+  box-shadow:
+    0 0 0 var(--mc-px) var(--mc-black),
+    inset var(--mc-px) var(--mc-px) 0 var(--mc-gui-light),
+    inset calc(-1 * var(--mc-px)) calc(-1 * var(--mc-px)) 0 var(--mc-gui-dark),
+    inset calc(2 * var(--mc-px)) calc(2 * var(--mc-px)) 0 var(--mc-gui-mid-light),
+    inset calc(-2 * var(--mc-px)) calc(-2 * var(--mc-px)) 0 var(--mc-gui-shadow),
+    calc(4 * var(--mc-px)) calc(4 * var(--mc-px)) 0 var(--mc-window-drop-shadow);
+  image-rendering: pixelated;
+}
+
+.label,
+.decoration {
+  position: absolute;
+  inset-inline-start: calc(var(--x) * var(--mc-px));
+  inset-block-start: calc(var(--y) * var(--mc-px));
+}
+
+.label {
+  z-index: var(--mc-z-labels);
+  font-family: var(--mc-font);
+  font-size: var(--mc-font-label);
+  line-height: var(--mc-font-label);
+  white-space: nowrap;
+}
+
+.decoration {
+  z-index: var(--mc-z-decoration);
+  inline-size: calc(var(--width) * var(--mc-px));
+  block-size: calc(var(--height) * var(--mc-px));
+  pointer-events: none;
+}
+
+.decoration[data-kind="playerPreview"] {
+  background: var(--mc-player-preview);
+  box-shadow:
+    inset var(--mc-px) var(--mc-px) 0 var(--mc-player-preview-inset),
+    inset calc(-1 * var(--mc-px)) calc(-1 * var(--mc-px)) 0 var(--mc-gui-light);
+}
+
+.decoration[data-kind="playerPreview"]::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: calc(13 * var(--mc-px));
+  inset-block-start: calc(7 * var(--mc-px));
+  inline-size: calc(10 * var(--mc-px));
+  block-size: calc(10 * var(--mc-px));
+  background: var(--mc-player-skin);
+  box-shadow:
+    0 calc(10 * var(--mc-px)) 0 calc(3 * var(--mc-px)) var(--mc-player-shirt),
+    calc(-7 * var(--mc-px)) calc(21 * var(--mc-px)) 0 var(--mc-player-shirt),
+    calc(7 * var(--mc-px)) calc(21 * var(--mc-px)) 0 var(--mc-player-shirt),
+    calc(-4 * var(--mc-px)) calc(35 * var(--mc-px)) 0 var(--mc-player-pants),
+    calc(4 * var(--mc-px)) calc(35 * var(--mc-px)) 0 var(--mc-player-pants);
+}
+
+.decoration[data-kind="craftingArrow"] {
+  background:
+    linear-gradient(var(--mc-gui-shadow), var(--mc-gui-shadow)) 0 40% / 70% calc(3 * var(--mc-px)) no-repeat,
+    linear-gradient(45deg, transparent 50%, var(--mc-gui-shadow) 50%) 75% 0 / 35% 50% no-repeat,
+    linear-gradient(135deg, transparent 50%, var(--mc-gui-shadow) 50%) 75% 100% / 35% 50% no-repeat;
+}
+
+.decoration[data-kind="panel"] {
+  background: var(--mc-panel-surface);
+  box-shadow:
+    inset var(--mc-px) var(--mc-px) 0 var(--mc-panel-highlight),
+    inset calc(-1 * var(--mc-px)) calc(-1 * var(--mc-px)) 0 var(--mc-panel-shadow);
+}
+
+.decoration[data-kind="divider"] {
+  background: var(--mc-gui-dark);
+  box-shadow: var(--mc-px) 0 0 var(--mc-gui-light);
+}

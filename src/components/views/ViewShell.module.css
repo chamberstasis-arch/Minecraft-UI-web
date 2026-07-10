@@ -1,0 +1,14 @@
+.view {
+  display: grid;
+  gap: calc(4 * var(--mc-px));
+  align-content: start;
+}
+
+.title {
+  margin: 0;
+  color: var(--mc-white);
+  font-family: var(--mc-font);
+  font-size: var(--mc-font-tooltip);
+  line-height: var(--mc-font-tooltip);
+  text-shadow: var(--mc-px) var(--mc-px) 0 var(--mc-black);
+}
